@@ -154,7 +154,7 @@ export default function Hero({ ready }) {
           />
 
           <div className="hr-note hand">
-            Full-Stack &amp; GSAP
+            UI/UX
             <br />
             enthusiast ✦
             <Arrow />
